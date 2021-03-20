@@ -1,7 +1,7 @@
 * Pythonic: dynamic and strong typing; meaningful whitespace; like Python all things being equal
 * import that (Zen of QAK)
   * Less is More
-  * There should be one obvious way of doing sane things (and ideally zero ways of doing foolish things)
+  * There should be one obvious way of doing sane things (and ideally zero ways of doing obviously stupid things)
 * No Object-Oriented Programming
 * No circular imports
 * Simple import rules (have to be in direct path?)
