@@ -1,5 +1,6 @@
 # Random Ideas
 
+* Name - undecided. QAK is just a placeholder. Actual name must be short and easy to type? No collisions with key programs esp Linux. Easy to google.
 * Pythonic: dynamic and strong typing; duck typing; meaningful whitespace; like Python all things being equal
 * import that (Zen of QAK)
   * Less is More
