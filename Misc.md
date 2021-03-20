@@ -1,3 +1,5 @@
+# Random Ideas
+
 * Pythonic: dynamic and strong typing; duck typing; meaningful whitespace; like Python all things being equal
 * import that (Zen of QAK)
   * Less is More
@@ -7,6 +9,7 @@
 * Simple import rules (have to be in direct path?)
 * No Enums
 * No pattern matching
+* Batteries not included (so easy to get packages on-line now)?
 
 
 
