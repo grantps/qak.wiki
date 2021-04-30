@@ -11,6 +11,7 @@
 * No Enums
 * No pattern matching
 * Batteries not included (so easy to get packages on-line now)?
+* Sane packaging (perhaps stolen from another language)
 
 
 
