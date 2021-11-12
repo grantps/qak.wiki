@@ -22,3 +22,12 @@ When to go OO; when a plain old function is what you need
 When to ask forgiveness; when to seek permission (Alex Martelli)
 
 etc
+
+
+https://lwn.net/SubscriberLink/875441/c29a2006cf489b7f/
+
+>     Ethan Furman liked the idea but would rather see a different operator (perhaps "?=") used because of the potential confusion with the walrus operator.
+    
+?=
+
+
