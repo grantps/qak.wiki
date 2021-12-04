@@ -31,3 +31,4 @@ https://lwn.net/SubscriberLink/875441/c29a2006cf489b7f/
 ?=
 
 
+On a note related to our talk, someone reminded me today of https://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742, which posits that JavaScript has a lot of rubbish, and that by not using any of that you can actually get a good language out of it. Are we essentially proposing "Python - The Good Parts" because of rubbish like walruses?
