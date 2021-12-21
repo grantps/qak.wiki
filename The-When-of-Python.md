@@ -1,3 +1,5 @@
+Check out /home/g/Documents/python/2022 Pycon for draft content etc
+
 Abstract:
 In 2001, the Ninth Annual International Python Conference was called “It Fits Your Brain” but is that still true two decades later? Is a language with asyncio, walrus operators, and structural pattern matching still brain-sized? In this talk, we explore the benefits of restricting / deprecating the use of certain language features with the goal of effectively shrinking the language. Given a choice between various alternatives, which should we prefer as the “obvious way of doing things”? What would a more opinionated Python look like? Although the specific choice made is arguably less important than the fact of there being a single choice not everyone will agree with our views so question time should be lively!
 
