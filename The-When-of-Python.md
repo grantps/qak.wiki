@@ -32,3 +32,7 @@ https://lwn.net/SubscriberLink/875441/c29a2006cf489b7f/
 
 
 On a note related to our talk, someone reminded me today of https://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742, which posits that JavaScript has a lot of rubbish, and that by not using any of that you can actually get a good language out of it. Are we essentially proposing "Python - The Good Parts" because of rubbish like walruses?
+
+We sometimes think about features we should steal from other languages. Often making Python great will be about not stealing some things. E.g. the HHHh command in the AHHH language - it does the following: "Square the value of the current memory cell and store it in the current memory cell".
+
+https://github.com/KyleM73/AHHH
