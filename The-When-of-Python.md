@@ -38,3 +38,5 @@ On a note related to our talk, someone reminded me today of https://www.amazon.c
 We sometimes think about features we should steal from other languages. Often making Python great will be about not stealing some things. E.g. the HHHh command in the AHHH language - it does the following: "Square the value of the current memory cell and store it in the current memory cell".
 
 https://github.com/KyleM73/AHHH
+
+"Turning 'wat' into 'why'" - Katie McLaughlin (Kiwi Pycon X) https://www.youtube.com/watch?v=AxJB2sWMS-k
