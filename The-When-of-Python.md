@@ -46,3 +46,16 @@ The Worst Programming Language Ever - Mark Rendle - NDC Oslo 2021 https://www.yo
 The pit of success - making it easiest to do the right thing.
 
 He want the pit of fail - actually, "The Booby-trapped Aztec Temple of Fail"
+
+Ben -  
+> One of the things we've discussed previously that I think
+> could be a key point in the presentation is the idea of readability.
+> It's an idea that everyone agrees is good and Pythonic (Zen of Python
+> etc.), but we can establish the position that readability doesn't just
+> mean "English-like" but means the code is easily understandable (e.g.
+> you can quickly simulate what the code does in your head) for someone
+> who is familiar with the language. From there, we can argue that
+> adding all of these new features makes Python less readable - there's
+> more syntax/paradigms that you need to keep in your head and
+> understand how they all interact (e.g. the gotchas of pattern matching
+> syntax).
