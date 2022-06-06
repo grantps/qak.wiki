@@ -40,3 +40,9 @@ We sometimes think about features we should steal from other languages. Often ma
 https://github.com/KyleM73/AHHH
 
 "Turning 'wat' into 'why'" - Katie McLaughlin (Kiwi Pycon X) https://www.youtube.com/watch?v=AxJB2sWMS-k
+
+The Worst Programming Language Ever - Mark Rendle - NDC Oslo 2021 https://www.youtube.com/watch?v=vcFBwt1nu2U&ab_channel=NDCConferences
+
+The pit of success - making it easiest to do the right thing.
+
+He want the pit of fail - actually, "The Booby-trapped Aztec Temple of Fail"
